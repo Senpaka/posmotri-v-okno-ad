@@ -2,4 +2,4 @@
 
 Проект, в котором можно выбрать видео из разных городов в зависимости от времени суток.
 
-https://github.com/3115penguin/posmotri-v-okno-ad
+https://github.com/Senpaka/posmotri-v-okno-ad
